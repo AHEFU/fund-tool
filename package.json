@@ -1,0 +1,23 @@
+{
+  "name": "taro-miniprogram",
+  "private": true,
+  "version": "1.0.0",
+  "description": "基于Taro框架的微信小程序",
+  "scripts": {
+    "dev:weapp": "taro build --type weapp --watch",
+    "build:weapp": "taro build --type weapp"
+  },
+  "dependencies": {
+    "@tarojs/cli": "^3.6.30",
+    "@tarojs/plugin-framework-react": "^3.6.30",
+    "@tarojs/plugin-platform-weapp": "^3.6.30",
+    "@tarojs/runtime": "^3.6.30",
+    "@tarojs/taro": "3.6.38",
+    "react": "^18.0.0"
+  },
+  "devDependencies": {
+    "@tarojs/shared": "3.6.38",
+    "@tarojs/webpack5-runner": "3.6.38",
+    "sass": "^1.50.0"
+  }
+}
